@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dr Murilo Cardoso - Conheça</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <style>
+    * {margin:0; padding:0; box-sizing:border-box;}
+    
+    body {
+      font-family: 'Roboto', sans-serif;
+      background:#f9f9f9;
+      color:#333;
+      line-height:1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #4CAF50, #66BB6A);
+      color:white;
+      text-align:center;
+      padding:40px 20px;
+      box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size:36px;
+      margin-bottom:15px;
+    }
+
+    header p {
+      font-size:18px;
+      font-weight:500;
+      margin-top:10px;
+    }
+
+    .foto {
+      width:180px;
+      height:180px;
+      border-radius:50%;
+      object-fit:cover;
+      margin:20px auto;
+      border:4px solid white;
+      transition: transform 0.3s;
+    }
+
+    .foto:hover {
+      transform: scale(1.05);
+    }
+
+    nav {
+      display:flex;
+      justify-content:center;
+      gap:25px;
+      background:#45a049;
+      padding:12px;
+      box-shadow:0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    nav a {
+      color:white;
+      text-decoration:none;
+      font-weight:bold;
+      font-size:16px;
+      transition: color 0.3s, transform 0.2s;
+    }
+
+    nav a:hover {
+      color:#e0f7e0;
+      transform: scale(1.1);
+    }
+
+    section {
+      max-width:900px;
+      margin:40px auto;
+      background:white;
+      padding:40px 30px;
+      border-radius:15px;
+      box-shadow:0 8px 20px rgba(0,0,0,0.1);
+      text-align:center;
+      transition: transform 0.3s;
+    }
+
+    section:hover {
+      transform: translateY(-5px);
+    }
+
+    section h2 {
+      font-family: 'Playfair Display', serif;
+      font-size:32px;
+      color:#4CAF50;
+      margin-bottom:25px;
+    }
+
+    /* Novo estilo para parágrafos menores, negrito e verdes */
+    section p {
+      font-size:16px;
+      font-weight:bold;
+      color:#388E3C; /* Verde escuro */
+      text-align:justify;
+      margin-bottom:20px;
+    }
+
+    .botao {
+      display:inline-block;
+      padding:14px 30px;
+      background-color:#4CAF50;
+      color:white;
+      text-decoration:none;
+      font-weight:bold;
+      font-size:16px;
+      border-radius:10px;
+      transition: background 0.3s, transform 0.2s, box-shadow 0.3s;
+      box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .botao:hover {
+      background-color:#66BB6A;
+      transform: scale(1.05);
+      box-shadow:0 6px 15px rgba(0,0,0,0.2);
+    }
+
+    footer {
+      text-align:center;
+      padding:20px;
+      background:#4CAF50;
+      color:white;
+      font-size:14px;
+      margin-top:40px;
+      box-shadow:0 -2px 5px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Dr. Murilo Cardoso</h1>
+  <img src="image.jpg" alt="Dr Murilo Cardoso" class="foto">
+  <p>Conheça mais sobre o trabalho e a experiência do Dr. Murilo Cardoso</p>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="sobre.html">Sobre</a>
+  <a href="contato.html">Contato</a>
+</nav>
+
+<section>
+  <h2>Conheça o Dr. Murilo</h2>
+  <p><strong>Murilo Cardoso</strong> (nascido em 04/06/2009) é nutricionista dedicado a orientar cada paciente com atenção e cuidado.</p>
+  <p>Com foco em hábitos saudáveis e qualidade de vida, oferece acompanhamento personalizado para transformar a saúde de forma prática e eficiente. Cada plano é feito sob medida, garantindo resultados reais e sustentáveis.</p>
+  <a href="sobre.html" class="botao">Saiba Mais</a>
+</section>
+
+<footer>
+  &copy; 2025 Dr. Murilo Cardoso
+</footer>
+
+</body>
+</html>
